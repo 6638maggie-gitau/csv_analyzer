@@ -1,0 +1,4 @@
+==CSV DATA ANALYSIS REPORT================================
+Total records:7 
+Total sales: ksh 801,000.00
+Average product price: ksh 18,114.29
